@@ -1,4 +1,4 @@
-# Multi-Platform Customer Feedback Analytics Platform
+# SentinelIQ-AI-Powered-Customer-Intelligence-Engine
 
 An end-to-end, production-quality analytics application designed to extract actionable business insights from customer reviews. 
 
